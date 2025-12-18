@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adham Ourahou | Email Copywriting Specialist</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 25, 47, 0.9), rgba(10, 25, 47, 0.95)), 
+                        url('background-hero.jpg') center/cover no-repeat;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #64ffda;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        
+        .main-title {
+            font-size: 4.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            background: linear-gradient(90deg, #64ffda, #4cc9f0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            font-weight: 300;
+            margin-bottom: 40px;
+            color: #ccd6f6;
+        }
+        
+        /* Bio Section */
+        .bio {
+            background: white;
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #0a192f;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #64ffda, #4cc9f0);
+        }
+        
+        .bio-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #64ffda20, #4cc9f020);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+            border-left: 4px solid #64ffda;
+        }
+        
+        .email-signature {
+            background: #0a192f;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+            text-align: center;
+            border: 2px solid #64ffda;
+        }
+        
+        .email-address {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #64ffda;
+            margin: 15px 0;
+            direction: ltr;
+            display: inline-block;
+        }
+        
+        /* Services Section */
+        .services {
+            background: #f8f9fa;
+            padding: 100px 0;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: #64ffda;
+            margin-bottom: 20px;
+        }
+        
+        .service-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #0a192f;
+        }
+        
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, #0a192f, #112240);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        
+        .cta-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(90deg, #64ffda, #4cc9f0);
+            color: #0a192f;
+            padding: 18px 45px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(100, 255, 218, 0.3);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 3rem;
+            }
+            
+            .subtitle {
+                font-size: 1.4rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .email-address {
+                font-size: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 2.5rem;
+            }
+            
+            .tagline {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="tagline">Email Copywriting Specialist</div>
+                <h1 class="main-title">I AM ADHAM OURAHOU</h1>
+                <h2 class="subtitle">Professional Email Copywriter Specializing in Welcome Emails, Value-Driven Campaigns & Promotional Content</h2>
+                
+                <div class="highlight">
+                    <p>I don't just write emails. I engineer inbox experiences that convert, connect, and compel action. With strategic copywriting that speaks directly to your audience's needs and desires, I transform your email list into a loyal community and a revenue-generating asset.</p>
+                </div>
+                
+                <div class="email-signature">
+                    <p>Ready to transform your email performance?</p>
+                    <div class="email-address">astaourahou@gmail.com</div>
+                    <p>Let's craft emails that get opened, read, and acted upon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bio Section -->
+    <section class="bio">
+        <div class="container">
+            <h2 class="section-title">WHO I AM</h2>
+            <div class="bio-content">
+                <p>I am a <strong>professional email copywriter</strong> with a singular focus: creating email content that doesn't just land in the inbox, but dominates it. My expertise lies in crafting compelling narratives that guide subscribers from initial welcome to loyal customer.</p>
+                
+                <p>In today's crowded digital space, your email is more than just a message—it's a direct conversation with your audience. I specialize in making that conversation meaningful, persuasive, and profitable. Whether it's a welcome sequence that sets the tone for your relationship, value-packed emails that establish authority, or promotional campaigns that drive sales, I write with strategic intent and psychological insight.</p>
+                
+                <div class="highlight">
+                    <p><strong>My philosophy is simple:</strong> Every email should serve a purpose, deliver value, and move the reader closer to taking action. I combine data-driven strategies with creative storytelling to produce email campaigns that consistently outperform industry benchmarks for open rates, click-through rates, and conversions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">MY SPECIALTIES</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="service-title">Welcome Email Sequences</h3>
+                    <p>Critical first impressions that set the stage for customer relationships. I create onboarding sequences that welcome, educate, and engage new subscribers from day one.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="service-title">Value-Driven Emails</h3>
+                    <p>Content-rich emails that provide genuine value, establish authority, and nurture subscriber relationships without the hard sell.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title">Promotional Campaigns</h3>
+                    <p>High-converting sales emails and promotional sequences that drive revenue while maintaining brand integrity and customer trust.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="cta-title">READY TO ELEVATE YOUR EMAIL GAME?</h2>
+            <p>Your inbox is your most valuable marketing channel. Let's make every message count.</p>
+            <a href="mailto:astaourahou@gmail.com" class="cta-button">
+                <i class="fas fa-paper-plane"></i> LET'S CONNECT
+            </a>
+        </div>
+    </section>
+
+    <script>
+        // Simple animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all service cards
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+            
+            // Observe highlight sections
+            document.querySelectorAll('.highlight, .email-signature').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
